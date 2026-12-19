@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>¡Feliz cumpleaños, Alaya!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="loader" class="screen">
+        <div class="loading-gift">🎁</div>
+        <h2>Cargando regalo de cumpleaños...</h2>
+        <div class="track">
+            <div id="bar"></div>
+        </div><output id="percent">0%</output>
+    </section>
+    <section id="welcome" class="screen" hidden>
+        <div class="sparkles" aria-hidden="true">✦ · ✧ · ✦</div>
+        <h2>Haz clic en el regalo...</h2><button id="gift" aria-label="Abrir regalo de cumpleaños"><svg
+                viewBox="0 0 246 236" role="img" aria-label="Regalo fucsia con cinta dorada">
+                <defs>
+                    <clipPath id="bodyClip">
+                        <path d="M9 62L64 78L157 94L233 47L229 161L157 235L19 185Z" />
+                    </clipPath>
+                    <clipPath id="lidClip">
+                        <path d="M0 39L98 0L245 22L243 46L157 94L2 63Z" />
+                    </clipPath>
+                </defs>
+                <image href="regalo.png" width="246" height="236" clip-path="url(#bodyClip)" />
+                <g class="lid">
+                    <image href="regalo.png" width="246" height="236" clip-path="url(#lidClip)" />
+                </g>
+            </svg></button>
+        <p>Una sorpresa hecha con mucho amor ♡</p>
+    </section>
+    <main id="celebration" hidden><canvas id="confetti" aria-hidden="true"></canvas>
+        <section class="hero">
+            <div class="eyebrow">HOY ES UN DÍA MÁGICO</div>
+            <h1>¡Feliz Cumpleaños! <span>Alaya</span></h1><svg class="flags" viewBox="0 0 300 75" aria-hidden="true">
+                <path d="M5 4Q150 95 295 4" fill="none" stroke="#c9ae70" stroke-width="2" />
+                <path d="M23 15L55 31L25 56Z M126 47L159 49L143 75Z M228 32L258 18L252 59Z" fill="#ffcb67" />
+                <path d="M57 32L90 43L63 67Z M193 44L226 33L211 68Z" fill="#f476a2" />
+                <path d="M91 43L124 48L105 73Z M160 49L192 44L180 75Z M259 18L280 7L280 47Z" fill="#79cce8" />
+            </svg>
+            <button id="cake" aria-label="Soplar la vela"><svg viewBox="0 0 300 280">
+                    <defs>
+                        <linearGradient id="choc">
+                            <stop stop-color="#48271d" />
+                            <stop offset=".5" stop-color="#a36b39" />
+                            <stop offset="1" stop-color="#3b2018" />
+                        </linearGradient>
+                        <radialGradient id="icing">
+                            <stop stop-color="#fffef5" />
+                            <stop offset="1" stop-color="#ffe5bd" />
+                        </radialGradient>
+                    </defs>
+                    <ellipse cx="150" cy="247" rx="112" ry="25" fill="#ddd9d5" />
+                    <path d="M48 142V235Q150 291 252 235V142Z" fill="url(#choc)" />
+                    <path d="M48 176Q150 230 252 176M48 207Q150 261 252 207" fill="none" stroke="#d49a60"
+                        stroke-width="6" />
+                    <path
+                        d="M48 142V167Q54 195 73 180L77 164Q105 184 124 176Q151 211 178 178L194 172Q196 215 216 198Q230 190 232 166L252 142Z"
+                        fill="#fff0d6" />
+                    <ellipse cx="150" cy="142" rx="102" ry="36" fill="url(#icing)" />
+                    <g stroke-width="5" stroke-linecap="round">
+                        <path d="M83 133l7 -3M175 155l7 2M213 132l6 3" stroke="#f58ab4" />
+                        <path d="M110 149l7 2M180 128l6 -3" stroke="#7cdbeb" />
+                        <path d="M134 158l6 -4M198 145l6 3" stroke="#a99af8" />
+                        <path d="M103 120l6 2M163 139l6 3" stroke="#f9c765" />
+                    </g>
+                    <rect x="144" y="78" width="12" height="53" rx="5" fill="#b63c35" />
+                    <path d="M145 88l10 7M145 105l10 7" stroke="#f88b69" stroke-width="3" />
+                    <g id="flame">
+                        <ellipse cx="150" cy="62" rx="8" ry="18" fill="#ffbd29" />
+                        <ellipse cx="150" cy="67" rx="4" ry="9" fill="#fff6a5" />
+                    </g>
+                </svg></button>
+            <p id="wish">Toca la vela y pide un deseo ✨</p><a class="down" href="#memories">DESLIZA ABAJO
+                <span>⌄</span></a>
+        </section>
+        <section id="memories" class="memory reveal">
+            <div class="eyebrow">UN REGALO PARA TI</div>
+            <h2>Pequeña Princesa</h2>
+            <figure><img src="alaya.png" alt="Fotografía de Alaya">
+                <figcaption>Alaya ♡ <br> Una sonrisa que ilumina el mundo</figcaption>
+            </figure>
+        </section>
+        <section class="letter reveal">
+            <div class="seal">♡</div>
+            <p class="eyebrow">CON TODO NUESTRO CARIÑO</p>
+            <h2>Para ti, querida Alaya</h2>
+            <p>Hoy celebramos un día muy especial: el día en que llegaste a llenar nuestras vidas de alegría, ternura y
+                amor.</p>
+            <p>Que cada día de tu vida esté lleno de sonrisas, juegos, abrazos y aventuras maravillosas. Que Dios cuide
+                siempre tus pasos y que nunca dejes de soñar.</p>
+            <p>Deseamos que crezcas rodeada de amor y que tu hermosa sonrisa siga iluminando el corazón de quienes te
+                queremos.</p>
+            <p class="signature">¡Feliz cumpleaños, pequeña princesa! ♡</p>
+        </section>
+        <footer>Hecho para Alaya ✨<br><button id="again">Volver a abrir el regalo</button></footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
