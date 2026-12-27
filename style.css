@@ -62,3 +62,10 @@ footer{color:#8f6a7c}
 #again{border:1px solid #d99ab2;border-radius:999px;background:#fff8fb;color:#a34f73;box-shadow:0 5px 16px #944d6d12;transition:transform .2s,background .2s}
 #again:hover{transform:translateY(-2px);background:#fceaf1}
 @media(max-width:480px){.memory{padding:68px 14px 48px}.memory-hint{max-width:92%;font-size:13px}.letter{margin:38px auto 56px}}
+
+/* Fondo con mas color: rosa, lavanda y durazno */
+#celebration{background:radial-gradient(ellipse at 8% 18%,#f2bdd2 0,transparent 31%),radial-gradient(ellipse at 92% 52%,#d9c9ee 0,transparent 34%),linear-gradient(180deg,#f7d2df 0%,#ead8f1 52%,#ffdfc4 100%)}
+.hero{background:radial-gradient(circle at 12% 18%,#efb5ce 0,transparent 27%),radial-gradient(circle at 86% 32%,#d8c7ef 0,transparent 28%),radial-gradient(circle at 50% 100%,#f8d0a8 0,transparent 34%),linear-gradient(145deg,#f6c8d9,#ead3ed 54%,#f5cdbb)}
+.hero .eyebrow{background:#fff0f5d9;border-color:#dfa9c0}
+.memory{background:radial-gradient(ellipse at 50% 22%,#f4cddd 0,#f2d5e4 48%,#dfd2f0 100%)}
+.memory-hint{background:#fff5f2d9;border-color:#e9c3d4}
