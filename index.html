@@ -83,9 +83,15 @@
         <section id="memories" class="memory reveal">
             <div class="eyebrow">UN REGALO PARA TI</div>
             <h2>Pequeña Princesa</h2>
-            <figure><img src="Alaia.png" alt="Fotografía de Alaia">
-                <figcaption>Alaia ♡ <br> Una sonrisa que ilumina el mundo</figcaption>
-            </figure>
+            <p class="memory-hint">Toca la foto para descubrir tu nota especial</p>
+            <div class="memory-carousel" id="memoryCarousel" aria-label="Carrusel de recuerdos">
+                <button class="memory-arrow" id="memoryPrev" type="button" aria-label="Foto anterior">‹</button>
+                <button class="memory-card" id="memoryCard" type="button" aria-pressed="false" aria-label="Voltear foto">
+                    <span class="memory-card-inner" id="memoryCardInner"></span>
+                </button>
+                <button class="memory-arrow" id="memoryNext" type="button" aria-label="Foto siguiente">›</button>
+            </div>
+            <div class="memory-pagination" id="memoryPagination" aria-label="Seleccionar foto"></div>
         </section>
         <section class="letter reveal">
             <div class="seal">♡</div>
