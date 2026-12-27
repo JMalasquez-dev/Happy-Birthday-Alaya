@@ -24,3 +24,41 @@
 .memory-dot[aria-current="true"]{background:#f4bd75;transform:scale(1.25)}
 @media(max-width:480px){.memory-carousel{flex-wrap:wrap;gap:10px}.memory-card{order:-1;width:min(340px,calc(100vw - 48px));height:clamp(530px,125vw,600px)}.memory-front img{height:calc(100% - 90px)}.memory-arrow{flex-basis:36px;width:36px;height:36px;font-size:25px}}
 @media(prefers-reduced-motion:reduce){.memory-card-inner,.memory-arrow,.memory-dot{transition:none}}
+
+/* Direccion visual: fiesta de cuento en rosa, lavanda y crema */
+:root{color-scheme:light;--berry:#854560;--berry-deep:#63364f;--rose:#c95f88;--rose-soft:#f8dce8;--lilac:#eee7fb;--cream:#fff7ed;--gold:#d6a856}
+body{background:#fff8fb;color:var(--berry-deep)}
+#celebration{min-height:100svh;color:var(--berry-deep);background:radial-gradient(ellipse at 8% 18%,#ffe4ef 0,transparent 30%),radial-gradient(ellipse at 92% 54%,#eee7fb 0,transparent 32%),linear-gradient(180deg,#fff9fc 0%,#fff6f5 48%,#fff8ed 100%)}
+.hero{color:var(--berry-deep);background:radial-gradient(circle at 12% 18%,#f8dce8 0,transparent 24%),radial-gradient(circle at 86% 32%,#e9e1fb 0,transparent 25%),radial-gradient(circle at 50% 100%,#fff0ce 0,transparent 30%),linear-gradient(145deg,#fff8fb,#fff5f4 52%,#f8f2ff)}
+.hero:before{z-index:0;background-image:radial-gradient(circle,#c95f8830 1.3px,transparent 1.8px),radial-gradient(circle,#d6a85644 1.2px,transparent 1.8px);opacity:.7}
+.hero>*{position:relative;z-index:1}
+.eyebrow{color:#a35b78}
+.hero .eyebrow{display:inline-flex;align-items:center;justify-content:center;padding:9px 16px;border:1px solid #eccbd9;border-radius:999px;background:#fffafbd9;box-shadow:0 5px 18px #874b6410}
+h1{color:#713d59;font-style:normal;letter-spacing:-.025em;text-shadow:0 3px 0 #ffffffa8}
+h1 span{color:#ca5f88;text-shadow:0 4px 18px #d46b8b29}
+#cake{filter:drop-shadow(0 14px 18px #87546b24)}
+#cake:focus-visible{outline-color:#bd6b8c}
+#wish{color:#8b526b}
+.down{color:#89536d}
+.down span{color:#c26688}
+.memory{padding:88px 20px 62px;background:radial-gradient(ellipse at 50% 22%,#fff 0,#fff9fb 48%,#f5effc 100%)}
+.memory .eyebrow,.letter .eyebrow{color:#ad6882}
+.memory h2,.letter h2{color:#713d59}
+.memory-hint{display:table;margin:0 auto 24px;padding:9px 15px;border:1px solid #f0dce5;border-radius:999px;background:#ffffffba;color:#86576e}
+.memory-card{filter:drop-shadow(0 16px 28px #75475b24)}
+.memory-face{border:1px solid #f1dce5;background:linear-gradient(155deg,#fffdfb,#fff3ee);color:#804760}
+.memory-front img{background:#fbf2f3}
+.memory-back{background:radial-gradient(circle at 85% 12%,#f4e9fb,transparent 40%),linear-gradient(145deg,#fff7ee,#ffe7ef)}
+.memory-back h3{color:#aa5578}
+.memory-back p{color:#75445e}
+.memory-arrow{border-color:#e8c6d4;background:#fffaf8;color:#a64f73;box-shadow:0 5px 15px #8e526014}
+.memory-arrow:hover{background:#fceaf1}
+.memory-dot{background:#d8bdcc}
+.memory-dot[aria-current="true"]{background:#d6a856}
+.letter{border:1px solid #f0dfd4;border-radius:24px;background:linear-gradient(145deg,#fffaf1,#fff2ec);color:#70465a;box-shadow:0 18px 55px #805c5c16}
+.seal{background:linear-gradient(145deg,#d46d91,#b94f79);box-shadow:0 7px 16px #a74c702d}
+.signature{color:#b94f79}
+footer{color:#8f6a7c}
+#again{border:1px solid #d99ab2;border-radius:999px;background:#fff8fb;color:#a34f73;box-shadow:0 5px 16px #944d6d12;transition:transform .2s,background .2s}
+#again:hover{transform:translateY(-2px);background:#fceaf1}
+@media(max-width:480px){.memory{padding:68px 14px 48px}.memory-hint{max-width:92%;font-size:13px}.letter{margin:38px auto 56px}}
