@@ -69,3 +69,14 @@ footer{color:#8f6a7c}
 .hero .eyebrow{background:#fff0f5d9;border-color:#dfa9c0}
 .memory{background:radial-gradient(ellipse at 50% 22%,#f4cddd 0,#f2d5e4 48%,#dfd2f0 100%)}
 .memory-hint{background:#fff5f2d9;border-color:#e9c3d4}
+
+/* Refuerzo de contraste y fotos llenas en marcos uniformes */
+#celebration{background:radial-gradient(ellipse at 8% 18%,#d99ab6 0,transparent 31%),radial-gradient(ellipse at 92% 52%,#c7add9 0,transparent 34%),linear-gradient(180deg,#dba9bf 0%,#d1b8dc 52%,#e6b99e 100%)}
+.hero{color:#51283f;background:radial-gradient(circle at 12% 18%,#d99ab7 0,transparent 27%),radial-gradient(circle at 86% 32%,#c8addd 0,transparent 28%),radial-gradient(circle at 50% 100%,#e5b896 0,transparent 34%),linear-gradient(145deg,#dca8bf,#d0b4dd 54%,#e4b59f)}
+.hero .eyebrow{color:#75435c;background:#fae6eed9;border-color:#c987a6}
+h1{color:#51283f}
+h1 span{color:#a83f70}
+.memory{background:radial-gradient(ellipse at 50% 22%,#d69bb7 0,#d0a7c0 48%,#c5aed9 100%)}
+.memory .eyebrow,.letter .eyebrow{color:#74445c}
+.memory h2,.letter h2{color:#51283f}
+.memory-front img{object-fit:cover;object-position:center 48%;background:#ead5df}
