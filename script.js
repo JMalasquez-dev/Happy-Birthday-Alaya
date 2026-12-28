@@ -38,3 +38,11 @@ function showMemory(index){
 memoryCard.onclick=()=>{const flipped=memoryCard.classList.toggle('is-flipped');memoryCard.setAttribute('aria-pressed',String(flipped));memoryCard.setAttribute('aria-label',flipped?'Volver a la foto':'Voltear foto '+(memoryIndex+1)+': '+memories[memoryIndex].caption)};
 memoryPrev.onclick=()=>showMemory(memoryIndex-1);memoryNext.onclick=()=>showMemory(memoryIndex+1);
 showMemory(0);
+
+const soundToggle=$('soundToggle'),musicPlayer=$('musicPlayer');
+soundToggle.onclick=()=>{
+ const playing=soundToggle.getAttribute('aria-pressed')==='true';
+ if(playing){musicPlayer.src='about:blank';soundToggle.setAttribute('aria-pressed','false');soundToggle.textContent='♫ Sonido';soundToggle.setAttribute('aria-label','Activar música');return}
+ musicPlayer.src='https://www.youtube-nocookie.com/embed/zoLJ6sa_oNE?autoplay=1&playsinline=1';
+ soundToggle.setAttribute('aria-pressed','true');soundToggle.textContent='♫ Pausar sonido';soundToggle.setAttribute('aria-label','Pausar música');
+};

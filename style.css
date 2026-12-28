@@ -61,6 +61,8 @@ h1 span{color:#ca5f88;text-shadow:0 4px 18px #d46b8b29}
 footer{color:#8f6a7c}
 #again{border:1px solid #d99ab2;border-radius:999px;background:#fff8fb;color:#a34f73;box-shadow:0 5px 16px #944d6d12;transition:transform .2s,background .2s}
 #again:hover{transform:translateY(-2px);background:#fceaf1}
+.sound-toggle{position:fixed;z-index:12;top:16px;right:16px;border:1px solid #d99ab2;border-radius:999px;padding:10px 17px;background:#fff8fb;color:#a34f73;box-shadow:0 5px 16px #944d6d20;font-weight:700}
+.sound-toggle[aria-pressed="true"]{background:#a34f73;color:#fff8fb}
 @media(max-width:480px){.memory{padding:68px 14px 48px}.memory-hint{max-width:92%;font-size:13px}.letter{margin:38px auto 56px}}
 
 /* Fondo con mas color: rosa, lavanda y durazno */
